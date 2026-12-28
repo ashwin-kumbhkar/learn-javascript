@@ -14,3 +14,33 @@ console.log(myDate.toLocaleString()); //shows both date and time clearly
 console.log(myDate.toLocaleTimeString());  //shows only time 
 console.log(myDate.toTimeString()); //shows time with timezone
 console.log(myDate.toUTCString());  //shows day, date and time but UTC time zone
+
+let myCreatedDate = new Date(2026, 0, 23); //month index start from 0=jan
+
+myCreatedDate = new Date(2026, 11, 28, 11, 1)
+
+myCreatedDate = new Date("01-22-2027");
+
+console.log(myCreatedDate.toString());
+console.log(myCreatedDate.getDate());
+console.log(myCreatedDate.getDay());
+console.log(myCreatedDate.getHours());
+
+let myTimeStamp = Date.now()
+console.log(myTimeStamp/1000);
+console.log("In Seconds: ", Math.floor(myTimeStamp/1000));
+
+
+//important 
+let newDate = new Date();
+
+
+console.log(newDate.toLocaleDateString('default', {
+    
+    weekday: "long"
+
+}));
+
+console.log(newDate.toDateString());
+
+
