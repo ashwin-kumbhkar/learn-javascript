@@ -5,7 +5,7 @@
     console.log(`Hello, ${name}`);
     
 
-})("Ashwin");
+})("Ashwin"); //semicolon is important for distinguishing two IIFEs
 
 ( (number) => {
     console.log(number + 2);
