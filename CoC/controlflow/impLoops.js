@@ -47,7 +47,13 @@ const cities = ["Bhopal", "Indore", "Gwalior", "Ujjain", "Shujalpur"]
 //     console.log(city);  
 // })
 
-cities.forEach( (index, city) => {
-    console.log(city, index, cities);
+// cities.forEach( (index, city) => {
+//     console.log(city, index, cities);
     
-})
+// })
+
+const bigCity = function (city){
+    console.log(city);   
+}
+
+cities.forEach(bigCity) //only reference, don't execute
