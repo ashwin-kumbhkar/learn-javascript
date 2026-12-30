@@ -35,3 +35,4 @@ let val1;
 val1 = null ?? 5 ?? 10
 
 console.log(val1);
+
