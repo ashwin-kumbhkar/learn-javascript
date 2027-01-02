@@ -18,7 +18,7 @@
 
         const parent = document.querySelector('.week')
         
-        const child = parent.children   //
+        const child = parent.children   //gives HTML collection
 
         console.log(parent);
         console.log(child[0]);
@@ -34,10 +34,15 @@
         console.log(parent.lastElementChild);
        
         const dayOne = document.querySelector('.day')
-        
         console.log(dayOne);
-
+        const dayTwo = child[1]
+        console.log(dayTwo);
+        
+        
         console.log(dayOne.parentElement);
+        console.log(dayTwo.nextElementSibling);
+        console.log(dayTwo.previousElementSibling);
+        
 
         console.log("NODES: ", parent.childNodes);
         
