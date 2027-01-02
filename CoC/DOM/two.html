@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM | Chai aur Code</title>
+</head>
+<body style="background-color: teal; font-size: 25px; color: white; font-weight: 500;">
+    <div class="week">
+        <div class="day">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thursday</div>
+        <div class="day">Friday</div>
+    </div>
+
+<script>
+
+        const parent = document.querySelector('.week')
+        
+        const child = parent.children   //
+
+        console.log(parent);
+        console.log(child[0]);
+
+        for (let i = 0; i < child.length; i++) {
+            const element = child[i];
+            console.log(element.innerText);    
+        }
+
+        child[1].style.backgroundColor = "blue"
+
+        console.log(parent.firstElementChild);
+        console.log(parent.lastElementChild);
+       
+        const dayOne = document.querySelector('.day')
+        
+        console.log(dayOne);
+
+        console.log(dayOne.parentElement);
+
+        console.log("NODES: ", parent.childNodes);
+        
+        
+        
+        
+
+</script>
+</body>
+</html>
