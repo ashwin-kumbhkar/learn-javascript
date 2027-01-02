@@ -115,14 +115,28 @@
 // console.log(langs.join(", "));
 
 
-const numArr = [10, 20, 30, 40, 50]
+// const numArr = [10, 20, 30, 40, 50]
 
-const sumOfNums = numArr.reduce((previous/*10*/, current/*20*/) => {
-    return previous + current;
-})
+// const sumOfNums = numArr.reduce((previous, current) => {
+//     return previous + current;
+// })
 
-console.log(`Sum is ${sumOfNums}`);
+// console.log(`Sum is ${sumOfNums}`);
 
 
+const students = [
+    { name: "Aman", marks: 85 },
+    { name: "Rahul", marks: 45 },
+    { name: "Ashwin", marks: 92 },
+    { name: "Priya", marks: 76 },
+    { name: "Rohit", marks: 35 }
+];
+
+const moreThan60 = students.filter( (mks) => mks.marks > 60)
+// const totalMarks = students.reduce((Object.marks, Object.marks) => {
+//     return Object.marks + Object.marks
+// })
+console.log(moreThan60);
+// console.log(totalMarks);
 
 
